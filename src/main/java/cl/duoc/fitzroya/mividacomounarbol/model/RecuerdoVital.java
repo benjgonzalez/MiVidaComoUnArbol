@@ -61,8 +61,7 @@ public abstract class RecuerdoVital {
         return codigoAnillo;
     }
 
-    // Es private: solo se usa en el constructor, así el código no se puede cambiar después (C5).
-    // La validación del formato la agregamos en un paso aparte.
+    // Es private: solo se usa en el constructor, así el código no se puede cambiar después de registrado
     private void setCodigoAnillo(String codigoAnillo) {
         if (codigoAnillo == null || codigoAnillo.isBlank()) {
             throw new IllegalArgumentException("El código de anillo no puede estar vacío.");
@@ -136,7 +135,7 @@ public abstract class RecuerdoVital {
         return guardabosques;
     }
 
-    // Todo recuerdo debe tener un guardabosques asociado (C4)
+    // Todo recuerdo debe tener un guardabosques asociado
     public void setGuardabosques(GuardabosquesAmigo guardabosques) {
         if (guardabosques == null) {
             throw new IllegalArgumentException("Debe asociar un guardabosques al recuerdo.");
@@ -150,7 +149,7 @@ public abstract class RecuerdoVital {
     /** @return aporte de biomasa y captura de carbono del episodio, en pesos. */
     public abstract double calcularAporteEcologico();
 
-    // Getter para que la tabla pueda mostrar el valor calculado (igual que getLuminosidadCalculada en Ofrenda)
+    // Getter para que la tabla pueda mostrar el valor calculado
     public double getAporteCalculado() {
         return calcularAporteEcologico();
     }
@@ -160,7 +159,7 @@ public abstract class RecuerdoVital {
         return guardabosques.getNombreCompleto();
     }
 
-    // true si el recuerdo ya está en el último estado (lo usaremos en R2 y R3)
+    // true si el recuerdo ya está en el último estado (se usa en los límites de recuerdos sin sellar)
     public boolean estaSellado() {
         return ESTADO_SELLADO.equals(estado);
     }
