@@ -22,6 +22,10 @@ public class AlianzaMicorrizica extends RecuerdoVital implements Compartible {
                               double alturaCopa, GuardabosquesAmigo guardabosques,
                               double litrosDiarios, int raicesMadre) {
         super(codigoAnillo, sector, nombreEpisodio, anioAnillo, alturaCopa, guardabosques);
+        // Formato del código: 4 letras y 2 números, o 2 letras y 4 números
+        if (!tieneFormato(getCodigoAnillo(), 4, 2) && !tieneFormato(getCodigoAnillo(), 2, 4)) {
+            throw new IllegalArgumentException("El código de anillo debe tener 4 letras y 2 números (ej: VIDA12) o 2 letras y 4 números (ej: VI1234).");
+        }
         setLitrosDiarios(litrosDiarios);
         setRaicesMadre(raicesMadre);
     }

@@ -27,6 +27,10 @@ public class HeridaFuegoSequia extends RecuerdoVital {
                              double alturaCopa, GuardabosquesAmigo guardabosques,
                              int areaDanada, String tipoAmenaza) {
         super(codigoAnillo, sector, nombreEpisodio, anioAnillo, alturaCopa, guardabosques);
+        // Formato del código: 3 letras y 2 números
+        if (!tieneFormato(getCodigoAnillo(), 3, 2)) {
+            throw new IllegalArgumentException("El código de anillo debe tener 3 letras y 2 números (ej: CIC12).");
+        }
         setAreaDanada(areaDanada);
         setTipoAmenaza(tipoAmenaza);
     }

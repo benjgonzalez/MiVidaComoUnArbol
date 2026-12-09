@@ -163,4 +163,27 @@ public abstract class RecuerdoVital {
     public boolean estaSellado() {
         return ESTADO_SELLADO.equals(estado);
     }
+
+    // Revisa que el código tenga primero "cantidadLetras" letras mayúsculas y después "cantidadNumeros" números.
+    // charAt(i) entrega el carácter que está en la posición i del texto (la primera posición es 0).
+    protected static boolean tieneFormato(String codigo, int cantidadLetras, int cantidadNumeros) {
+        if (codigo.length() != cantidadLetras + cantidadNumeros) {
+            return false;
+        }
+        for (int i = 0; i < codigo.length(); i++) {
+            char c = codigo.charAt(i);
+            if (i < cantidadLetras) {
+                // En las primeras posiciones debe ir una letra de la A a la Z
+                if (c < 'A' || c > 'Z') {
+                    return false;
+                }
+            } else {
+                // En las posiciones siguientes debe ir un número del 0 al 9
+                if (c < '0' || c > '9') {
+                    return false;
+                }
+            }
+        }
+        return true;
+    }
 }
