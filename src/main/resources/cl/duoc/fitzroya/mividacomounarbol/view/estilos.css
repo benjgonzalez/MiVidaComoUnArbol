@@ -1,0 +1,78 @@
+/* Hoja de estilos de todas las ventanas: colores del bosque de alerces */
+
+/* Fondo de la ventana en verde muy suave */
+.root {
+    -fx-background-color: #F1F7EE;
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-font-size: 13px;
+}
+
+/* Títulos de cada ventana */
+.titulo {
+    -fx-text-fill: #2F4F2F;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+/* Subtítulos de cada sección del formulario */
+.subtitulo {
+    -fx-text-fill: #5B3A29;
+    -fx-font-weight: bold;
+}
+
+/* Campos de texto y listas desplegables con borde verde */
+.text-field, .combo-box {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #8FB98B;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+}
+
+/* Resaltado del campo al hacer clic */
+.text-field:focused, .combo-box:focused {
+    -fx-border-color: #2F6B3A;
+}
+
+/* Botones en verde bosque */
+.button {
+    -fx-background-color: #2F6B3A;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6px;
+    -fx-padding: 6px 14px;
+    -fx-cursor: hand;
+}
+
+/* Efecto al pasar el mouse sobre el botón */
+.button:hover {
+    -fx-background-color: #3E8A4B;
+}
+
+/* Efecto al presionar el botón */
+.button:pressed {
+    -fx-background-color: #24522D;
+}
+
+/* Botón de eliminar en color corteza */
+.boton-eliminar {
+    -fx-background-color: #8B4A2B;
+}
+
+.boton-eliminar:hover {
+    -fx-background-color: #A65A35;
+}
+
+/* Tabla con borde verde y encabezado oscuro */x
+.table-view {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #8FB98B;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #2F4F2F;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+}
