@@ -205,11 +205,11 @@ public class RecuerdoDAOImpl implements RecuerdoDAO {
             try (ResultSet rs = ps.executeQuery()) {
                 if (rs.next()) {
                     GuardabosquesAmigo guardabosques = new GuardabosquesAmigo(
+                            rs.getInt("id"),
                             rs.getString("rut"),
                             rs.getString("nombre_completo"),
                             rs.getString("telefono")
                     );
-                    guardabosques.setId(rs.getInt("id"));
                     return guardabosques;
                 }
                 return null;
