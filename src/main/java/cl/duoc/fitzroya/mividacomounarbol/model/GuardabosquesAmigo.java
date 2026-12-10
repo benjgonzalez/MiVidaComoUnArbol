@@ -21,7 +21,13 @@ public class GuardabosquesAmigo {
         setNombreCompleto(nombreCompleto);
         setTelefono(telefono);
     }
-
+    // Constructor sobrecargado: cuando el guardabosques viene de la BD con su id
+    public GuardabosquesAmigo(int id, String rut, String nombreCompleto, String telefono) {
+        setId(id);
+        setRut(rut);
+        setNombreCompleto(nombreCompleto);
+        setTelefono(telefono);
+    }
     public int getId() {
         return id;
     }

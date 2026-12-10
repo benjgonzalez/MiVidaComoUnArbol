@@ -57,11 +57,11 @@ public class RecuerdoDAOImpl implements RecuerdoDAO {
             while (rs.next()) {
                 // Primero armamos el guardabosques de esa fila
                 GuardabosquesAmigo guardabosques = new GuardabosquesAmigo(
+                        rs.getInt("id_guardabosques"),
                         rs.getString("rut"),
                         rs.getString("nombre_completo"),
                         rs.getString("telefono")
                 );
-                guardabosques.setId(rs.getInt("id_guardabosques"));
 
                 // Datos comunes a todos los recuerdos
                 int idTipo = rs.getInt("id_tipo");
