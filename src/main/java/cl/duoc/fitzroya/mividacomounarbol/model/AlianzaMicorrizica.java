@@ -34,10 +34,10 @@ public class AlianzaMicorrizica extends RecuerdoVital implements Compartible {
         return litrosDiarios;
     }
 
-    // Debe ser más de 0 y hasta 1.000 litros diarios
+    // Debe ser de 0,01 a 1.000 litros diarios
     public void setLitrosDiarios(double litrosDiarios) {
-        if (litrosDiarios <= 0 || litrosDiarios > LITROS_MAXIMOS) {
-            throw new IllegalArgumentException("Los litros diarios deben ser mayores a 0 y hasta 1.000.");
+        if (litrosDiarios < 0.01 || litrosDiarios > LITROS_MAXIMOS) {
+            throw new IllegalArgumentException("Los litros diarios deben ser de 0,01 a 1.000.");
         }
         this.litrosDiarios = litrosDiarios;
     }
